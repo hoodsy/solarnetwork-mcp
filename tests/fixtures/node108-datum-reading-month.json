@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "data": {
+    "totalResults": 2,
+    "startingOffset": 0,
+    "returnedResultCount": 2,
+    "results": [
+      {
+        "created": "2026-05-31 11:57:30.323Z",
+        "localDate": "2026-05-31",
+        "localTime": "23:57",
+        "nodeId": 108,
+        "sourceId": "DB",
+        "wattHours_start": 314047196,
+        "wattHours_end": 318816249,
+        "wattHoursReverse_start": 3695701,
+        "wattHoursReverse_end": 3697423,
+        "wattHours": 4769053,
+        "wattHoursReverse": 1722,
+        "timeZone": "Pacific/Auckland",
+        "endDate": "2026-06-30 11:59:30.34Z",
+        "localEndDate": "2026-06-30 23:59:30.34"
+      },
+      {
+        "created": "2026-05-31 04:46:37.006Z",
+        "localDate": "2026-05-31",
+        "localTime": "16:46",
+        "nodeId": 108,
+        "sourceId": "Main",
+        "wattHours_start": 49156970,
+        "wattHours_end": 49270310,
+        "wattHours": 113340,
+        "timeZone": "Pacific/Auckland",
+        "endDate": "2026-06-30 04:32:37.003Z",
+        "localEndDate": "2026-06-30 16:32:37.003"
+      }
+    ]
+  }
+}

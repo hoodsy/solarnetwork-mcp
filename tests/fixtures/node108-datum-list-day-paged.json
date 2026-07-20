@@ -1,0 +1,70 @@
+{
+  "success": true,
+  "data": {
+    "totalResults": 150,
+    "startingOffset": 0,
+    "returnedResultCount": 5,
+    "results": [
+      {
+        "created": "2026-05-31 12:00:00Z",
+        "localDate": "2026-06-01",
+        "localTime": "00:00",
+        "nodeId": 108,
+        "sourceId": "DB",
+        "watts_min": 917,
+        "watts_max": 8539,
+        "watts": 2374.6910714285714,
+        "wattHours": 57070.68598097871,
+        "wattHoursReverse": 0
+      },
+      {
+        "created": "2026-06-01 12:00:00Z",
+        "localDate": "2026-06-02",
+        "localTime": "00:00",
+        "nodeId": 108,
+        "sourceId": "DB",
+        "watts_min": 1189,
+        "watts_max": 24432,
+        "watts": 5879.639431616341,
+        "wattHours": 141453.68663213402,
+        "wattHoursReverse": 0
+      },
+      {
+        "created": "2026-06-02 12:00:00Z",
+        "localDate": "2026-06-03",
+        "localTime": "00:00",
+        "nodeId": 108,
+        "sourceId": "DB",
+        "watts_min": 1162,
+        "watts_max": 22608,
+        "watts": 7144.071942446043,
+        "wattHours": 170803.74632391176,
+        "wattHoursReverse": 0
+      },
+      {
+        "created": "2026-06-03 12:00:00Z",
+        "localDate": "2026-06-04",
+        "localTime": "00:00",
+        "nodeId": 108,
+        "sourceId": "DB",
+        "watts_min": 1152,
+        "watts_max": 27098,
+        "watts": 7494.086642599278,
+        "wattHours": 179495.39075855486,
+        "wattHoursReverse": 0
+      },
+      {
+        "created": "2026-06-04 12:00:00Z",
+        "localDate": "2026-06-05",
+        "localTime": "00:00",
+        "nodeId": 108,
+        "sourceId": "DB",
+        "watts_min": 1118,
+        "watts_max": 22561,
+        "watts": 6500.716337522442,
+        "wattHours": 153377.1498530052,
+        "wattHoursReverse": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "data": {
+    "dayCount": 4785,
+    "endDate": "2026-07-20 13:49:37.007",
+    "endDateMillis": 1784512177007,
+    "monthCount": 157,
+    "startDate": "2013-06-13 16:12:48.258",
+    "startDateMillis": 1371096768258,
+    "timeZone": "Pacific/Auckland",
+    "yearCount": 13
+  }
+}

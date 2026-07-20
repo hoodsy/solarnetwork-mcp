@@ -1,0 +1,27 @@
+{
+  "name": "solarnetwork-mcp",
+  "version": "0.1.0",
+  "description": "Read-only MCP server for SolarNetwork datum streams (SolarQuery API)",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "solarnetwork-mcp": "dist/index.js"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "smoke": "SMOKE=1 vitest run tests/smoke.live.test.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}

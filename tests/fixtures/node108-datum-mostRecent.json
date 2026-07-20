@@ -1,0 +1,53 @@
+{
+  "success": true,
+  "data": {
+    "totalResults": 5,
+    "startingOffset": 0,
+    "returnedResultCount": 5,
+    "results": [
+      {
+        "created": "2026-07-20 01:49:30.329Z",
+        "localDate": "2026-07-20",
+        "localTime": "13:49",
+        "nodeId": 108,
+        "sourceId": "DB",
+        "watts": 23866,
+        "wattHours": 320685396,
+        "wattHoursReverse": 3701264
+      },
+      {
+        "created": "2026-07-20 01:49:30.329Z",
+        "localDate": "2026-07-20",
+        "localTime": "13:49",
+        "nodeId": 108,
+        "sourceId": "B",
+        "watts": 10253
+      },
+      {
+        "created": "2026-07-20 01:49:30.329Z",
+        "localDate": "2026-07-20",
+        "localTime": "13:49",
+        "nodeId": 108,
+        "sourceId": "C",
+        "watts": 4789
+      },
+      {
+        "created": "2026-07-20 01:49:30.329Z",
+        "localDate": "2026-07-20",
+        "localTime": "13:49",
+        "nodeId": 108,
+        "sourceId": "A",
+        "watts": 8825
+      },
+      {
+        "created": "2026-07-20 01:49:37.007Z",
+        "localDate": "2026-07-20",
+        "localTime": "13:49",
+        "nodeId": 108,
+        "sourceId": "Main",
+        "watts": 1609,
+        "wattHours": 49376780
+      }
+    ]
+  }
+}
